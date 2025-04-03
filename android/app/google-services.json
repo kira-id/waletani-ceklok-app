@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "181332138879",
+    "project_id": "waletani-ceklok",
+    "storage_bucket": "waletani-ceklok.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181332138879:android:c191a2a3c5d84767e2584a",
+        "android_client_info": {
+          "package_name": "com.waletani.waletani_ceklok_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REDACTED_SECRET_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:181332138879:android:6840f90467eee623e2584a",
+        "android_client_info": {
+          "package_name": "com.waletani.waletani_ceklok_mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "REDACTED_SECRET_0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
